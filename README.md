@@ -1,8 +1,6 @@
 ### Hi, I'm Sakshi Gagwani
 
-Building **full-stack web applications**, **REST APIs**, and **applied ML systems**.
-
-Computer Science & Engineering mindset with an Electrical Engineering background — focused on **Software Development, Full-Stack Web Applications, and Applied ML**.
+Building **full-stack web applications**, **REST APIs**, and **applied ML systems**. — focused on **Software Development, Full-Stack Web Applications, and Applied ML**.
 
 #### Featured Projects
 - **[LabelGuard AI](https://github.com/sakshi12g/AI-BASED-MEDICAL-DEVICE-LABELING)** — AI-powered medical device labeling & regulatory intelligence with FastAPI backend, Streamlit dashboard, and RAG over FDA/IMDRF/EU sources.
